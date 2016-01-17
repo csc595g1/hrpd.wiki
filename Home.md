@@ -1,1 +1,1 @@
-Welcome to the hrpd wiki!
+Welcome to the hrpd (Home Reminder, Prevention, Detection) wiki!
