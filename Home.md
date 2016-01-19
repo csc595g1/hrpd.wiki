@@ -2,9 +2,11 @@
   
 **Current Team:**  
 Cohn, Clayton  
-Flauta, Llewellyn  
+Ghule, Sarica Dattatray   
 Joshi, Dhaval  
 Miller, Edward  
 Okoye, Faithful Uchenna  
 Patel, Advait Rajeshkumar  
-Wilhelm, Mark  
+Thirupur,Lavanya Latha  
+Wilhelm, Mark
+
