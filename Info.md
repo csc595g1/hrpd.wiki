@@ -5,3 +5,7 @@
 [Raspberry Pi Hardware](elinux.org/RPi_VerifiedPeripherals)
 
 [Info for a home automation driver](www.cm19a.com)
+
+[Wiring guide for the Pi](https://projects.drogon.net/raspberry-pi/wiringpi/)
+
+Source code for wiring: git clone git://git.drogon.net/wiringPi && cd wiringPi && ./build  
