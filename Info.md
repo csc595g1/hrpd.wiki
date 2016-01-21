@@ -8,4 +8,6 @@
 
 [Wiring guide for the Pi](https://projects.drogon.net/raspberry-pi/wiringpi/)
 
+[Arduino](https://www.arduino.cc/)
+
 Source code for wiring: git clone git://git.drogon.net/wiringPi && cd wiringPi && ./build  
