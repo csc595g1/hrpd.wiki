@@ -4,7 +4,7 @@
 Cohn, Clayton  
 Ghule, Sarica Dattatray   
 Joshi, Dhaval  
-Miller, Edward  
+Miller, Edward - miller.edwardg@gmail.com
 Okoye, Faithful Uchenna  
 Patel, Advait Rajeshkumar  
 Thirupur,Lavanya Latha  
